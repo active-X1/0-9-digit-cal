@@ -1,3 +1,0 @@
-Python 3.14 or more installed
-No external pakages are required as python comes with tkinter as it included in python standard library
-Except on some Linux distros which you have to grab based on your distro
